@@ -1,0 +1,13 @@
+{
+  "name": "download-listing-photos",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Paste an Airbnb listing URL and download all of its listing photos.",
+  "scripts": {
+    "download": "node download.js"
+  },
+  "dependencies": {
+    "playwright": "^1.47.0"
+  }
+}
